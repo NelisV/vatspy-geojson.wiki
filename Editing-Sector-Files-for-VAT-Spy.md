@@ -72,6 +72,10 @@ To make sure the geometry is displayed correctly on all zoom levels and simplify
 
 ![](https://i.imgur.com/inv2mXP.png)
 
+24. Click Apply.
+
+![](https://i.imgur.com/H0QBcJ6.png)
+
 ### Editing Sectors
 
 
