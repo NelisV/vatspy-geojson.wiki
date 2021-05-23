@@ -84,7 +84,7 @@ To make sure the geometry is displayed correctly on all zoom levels and simplify
 28. By pointing, dragging and clicking, edit the polygons to your liking. New polygons can also be created using the Add Polygon Feature button ![](http://uploads.nvoogd.nl/gallery-images/2021-05-23_0130_638).
 
 ## Updating Feature Properties
-29. After updating the geometry, some of it's properties still need to be updated. Right click on the layer to open it's attribute table. 
+29. After updating the geometry, some of it's properties still need to be updated. Right click on the layer to open its attribute table. 
 30. To narrow down the list, only display edited and new features.
 
 ![](https://i.imgur.com/p0ahEwE.png)
