@@ -119,7 +119,8 @@ To make sure the geometry is displayed correctly on all zoom levels and simplify
 39. Click Parse
 
 ## Wrap-up
-The created FIRBoundaries.dat file can be used directly in VAT-Spy or be uploaded to the VAT-Spy Data Project Github. 
+Use the changed sectors from your new FIRBoundaries.dat file and replace them in the version downloaded from the github and push them. 
+
 ### Tips
 * Use the snapping tool to make sure all polygons align.
 * [The topology checker](https://docs.qgis.org/3.16/en/docs/user_manual/plugins/core_plugins/plugins_topology_checker.html) in the vector menu can be used to check for gaps. 
