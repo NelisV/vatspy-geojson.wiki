@@ -7,7 +7,7 @@
 > * [Download QGIS](https://qgis.org/en/site/forusers/download.html)
 > * If you're not familiar with GIS applications, i can recommend this [30 minute tutorial by Karl Karlsson](https://www.youtube.com/watch?v=kCnNWyl9qSE)
 
-> * [Download the latest version of vatspy-geojson](https://github.com/NelisV/vatspy-geojson/releases)
+> * [Download the Alpha 2 version of vatspy-geojson](https://github.com/NelisV/vatspy-geojson/releases/tag/v0.2-alpha)
 > * Fork and download the wip (next month) branch of the [vatspy-data-project](https://github.com/vatsimnetwork/vatspy-data-project)
 > * Download a background raster map, [Natural Earth 1:50](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/) is a good choice. 
 
